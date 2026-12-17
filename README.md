@@ -1,6 +1,6 @@
 # Jiangtherapee-Raw-DeNoise-World-Best
 
-[下载双模式推理权重](https://github.com/y-g-jiang/Jiangtherapee-Raw-DeNoise-World-Best/releases/tag/weights-2026-11-24)：夜景平滑 **JRDN-CNN 619636**，细节保留 **JRDN-NAF 435981**。发布页附文件校验值；该下载不含桌面运行环境。
+[下载双模式推理权重](https://github.com/y-g-jiang/Jiangtherapee-Raw-DeNoise-World-Best/releases/tag/weights-2026-11-24)：夜景平滑 **JRDN-CNN 619636**，细节保留 **JRDN-NAF 435981**。发布权重的能力在xd2和xd3之间，我并不满意，不过暂时会接入一些我的端到端大模型中（毕竟其他开源降噪更差，我就用我自己的了）。更大模型效果更好，我还在优化速度。效果比xd3差是因为我的训练集出了一些问题，我还在排查。
 
 <img width="1913" height="1042" alt="b586e94a8bf83c7f9b79fdc62e7614d1" src="https://github.com/user-attachments/assets/17f3ee90-c309-41f9-a126-3e831acb377e" />
 
